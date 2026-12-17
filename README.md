@@ -15,7 +15,9 @@
 
 <br>
 
-This is the repository for the paper "PPI2Text: Captioning Protein-Protein Interactions with Coordinate-Aligned Pair-Map Decoding". 
+This is the repository for the paper **"PPI2Text: Captioning Protein-Protein Interactions with Coordinate-Aligned Pair-Map Decoding"** by Xiao Fei, Sarah Almeida Carneiro, Yang Zhang, Lawrence Paul Petalidis, Achilleas Tsortos, Costas Bouyioukos, and Michalis Vazirgiannis. 
+
+We're excited to share that our paper has been accepted to 🎉 ICLR 2027 !
 
 ## Model Architecture
 
